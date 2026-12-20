@@ -1226,6 +1226,7 @@ Research has been done and validated through:
 - [Crunchbase](https://www.crunchbase.com/)
 - [DealRoom](https://dealroom.co)
 - [Pitchbook](https://pitchbook.com)
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Contributing
 
